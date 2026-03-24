@@ -1,6 +1,7 @@
 <template>
-  <div>
-    <h1>App ทำงานแล้ว ✅</h1>
+  <div id="app">
+    <h1>POS System 💰</h1>
+    <p>ระบบทำงานแล้ว ✅</p>
   </div>
 </template>
 
@@ -8,4 +9,16 @@
 export default {
   name: "App"
 }
-</script>.
+</script>
+
+<style>
+#app {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #42b983;
+}
+</style>
